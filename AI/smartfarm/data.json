@@ -1,0 +1,429 @@
+{
+  "zambian_academic_papers": [
+    {
+      "paper": {
+        "author": "Deka, B.",
+        "title": "The Solidarity Model: Zambia Public Health Insurance Scheme",
+        "university": null,
+        "department": "Policy Monitoring and Research Centre",
+        "location": "Lusaka, Zambia",
+        "year": 2018,
+        "type": "Working Paper",
+        "publisher": "Policy Monitoring and Research Centre",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Public Health",
+          "Health Financing"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5828"
+      },
+      "references": [
+        {
+          "author": "Saltman, R. B.",
+          "title": "Health sector solidarity: a core European value but with broadly varying content",
+          "publisher": "Israel Journal of Health Policy Research",
+          "year": 2015,
+          "pages": "4:5",
+          "doi": "10.1186/2045-4015-4-5"
+        },
+        {
+          "author": "Knaul, F. M. et al.",
+          "title": "Health insurance in Mexico: achieving universal coverage through structural reform",
+          "publisher": "Health Aff (Millwood)",
+          "year": 2005,
+          "pages": "24(6):1467-76"
+        },
+        {
+          "author": "Zambia Household Health Expenditure and Utilization Survey 2015 report",
+          "title": "Unpublished",
+          "publisher": null,
+          "year": 2015,
+          "pages": null
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Besa, C.",
+        "title": "Negligible therapeutic effects of enalapril in a 65-year-old black man of essential hypertension",
+        "university": "Michael Chilufya Sata School of Medicine, Copperbelt University",
+        "department": null,
+        "location": "Ndola, Zambia",
+        "year": 2017,
+        "type": "Technical Report",
+        "publisher": "Health Press Zambia Bull",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Enalapril--Zambia",
+          "Hypertension--Zambia"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5815"
+      },
+      "references": [
+        {
+          "author": "McKay, G. A.; Reid, J. L.; Walter, M. R.",
+          "title": "Lecture notes: Clinical pharmacology and therapeutics",
+          "publisher": "John Wiley and Sons",
+          "year": 2010,
+          "pages": "8th edition, West Sussex, UK"
+        },
+        {
+          "author": "Mancia, G.; Omboni, S.; Agabiti-Rosei, E.; Casati, R.; Fogari, R.; Leonetti, G. et al.",
+          "title": "Antihypertensive efficacy of manidipine and enalapril in hypertensive diabetic patients",
+          "publisher": "Journal of Cardiovascular Pharmacology",
+          "year": 2000,
+          "pages": "35(6):926-931"
+        },
+        {
+          "author": "Banerjee, Y.",
+          "title": "Counterfeit and substandard drugs in Sub-Saharan Africa may pose a major hurdle to H3Africa's initiative to study genetics of kidney disease progression",
+          "publisher": "Kidney International",
+          "year": 2017,
+          "pages": "91(1):252-253"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Bakyaita, N.; Mweemba, N.",
+        "title": "Universal Health Coverage: A perspective of the WHO country office in Zambia",
+        "university": null,
+        "department": null,
+        "location": "Lusaka, Zambia",
+        "year": 2018,
+        "type": "Working Paper",
+        "publisher": "Health Press Zambia Bull",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "World Health Organization--Zambia",
+          "Universal Health--Zambia"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5695"
+      },
+      "references": [
+        {
+          "author": "World Health Organization",
+          "title": "Universal Health Coverage (UHC)",
+          "year": 2017,
+          "publisher": "WHO, Geneva, Switzerland",
+          "url": "http://www.who.int/en/news-room/fact-sheets/detail/universal-health-coverage-(uhc)"
+        },
+        {
+          "author": "Government of the Republic of Zambia",
+          "title": "Seventh National Development Plan 2017-2021: Accelerating development efforts towards vision 2030 without leaving anyone behind",
+          "year": 2017,
+          "publisher": "Ministry of National Development Planning, Lusaka, Zambia"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Siziya, S.",
+        "title": "Anthrax outbreaks and epidemics in Zambia, 1990-2011: A review",
+        "university": "Michael Chilufya Sata School of Medicine, Copperbelt University",
+        "department": null,
+        "location": "Ndola, Zambia",
+        "year": 2017,
+        "type": "Research Article",
+        "publisher": "Health Press Zambia Bull",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Anthrax--Epidemics--Zambia",
+          "Bacillus anthracis Infection--Zambia",
+          "Infectious Disease Outbreaks--Zambia",
+          "Anthrax, Disease Outbreaks--Zambia"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5442"
+      },
+      "references": [
+        {
+          "author": "Manchee RJ, Broster MG, Stagg AJ, Hibb SE",
+          "title": "Formaldehyde solution effectively inactivates spores of Bacillus anthracis on the Scottish island of Gruinard",
+          "year": 1994,
+          "journal": "Appl Environ Microbiol",
+          "volume": 60,
+          "pages": "4167–4171"
+        },
+        {
+          "author": "World Organisation for Animal Health, WHO, FAO",
+          "title": "Anthrax in humans and animals, 4th edition",
+          "year": 2008,
+          "publisher": "WHO, Geneva"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Mwanza, J.; Paul, R.; Ncheka, J.M.; Petlovani, P.",
+        "title": "Appropriateness of antipsychotic drugs prescribed for First episode psychosis by clinicians at Chainama Hills College Hospital in Lusaka",
+        "university": "University of Zambia School of Medicine",
+        "department": "Department of Psychiatry",
+        "location": "Lusaka, Zambia",
+        "year": 2017,
+        "type": "Research Article",
+        "publisher": "Health Press Zambia Bull",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Antipsychotic Drugs--Zambia",
+          "Psychosis--Zambia",
+          "Neuroleptic Drugs--Zambia"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5438"
+      },
+      "references": [
+        {
+          "author": "Addington, J.; Van Mastrigt, S.; Addington, D.",
+          "title": "Duration of untreated psychosis: impact on 2-year outcome",
+          "year": 2008,
+          "journal": "Psychol Med",
+          "volume": 34,
+          "pages": "277–284"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Hammerstein, N.; Paul, R.; Ncheka, J.",
+        "title": "Increasing problem of alcohol abuse among the Zambian population in the psychiatric setting",
+        "university": "International Psychoanalytic University, Berlin, Germany; University Teaching Hospital, Lusaka, Zambia",
+        "department": "Psychiatry",
+        "location": "Lusaka, Zambia",
+        "year": 2017,
+        "type": "Research Article",
+        "publisher": "Health Press Zambia Bull",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Alcohol Abuse--Zambia",
+          "Alcohol Related Disorders--Zambia",
+          "Alcohol Addiction--Zambia"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5437"
+      },
+      "references": [
+        {
+          "author": "World Health Organization",
+          "title": "Global health risks: mortality and burden of disease attributable to selected major risks",
+          "url": "http://www.who.int/healthinfo/global_burden_disease/GlobalHealthRisks_report_full.pdf"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Paul, R.; Panchal, S.; Zimba, K.",
+        "title": "Description of cases of parasuicides reported at University Teaching Hospital, Lusaka, Zambia: preliminary findings",
+        "university": "University of Zambia, School of Medicine",
+        "department": "Psychiatry",
+        "location": "Lusaka, Zambia",
+        "year": 2017,
+        "type": "Research Report",
+        "publisher": "Health Press Zambia Bull",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Parasuicides--Zambia",
+          "Deliberate Self-Harm--Zambia"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5436"
+      },
+      "references": [
+        {
+          "author": "World Health Organization",
+          "title": "Health topics: Suicide",
+          "url": "http://www.who.int/topics/suicide/en/"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Lukonde, E.; Siziya, S.",
+        "title": "Characteristics of patients with psychosis at Ndola Teaching Hospital Psychiatric Unit, Zambia",
+        "university": "Copperbelt University",
+        "department": "Department of Clinical Sciences, Michael Chilufya Sata School of Medicine",
+        "location": "Ndola, Zambia",
+        "year": 2017,
+        "type": "Article",
+        "publisher": "Health Press Zambia Bulletin",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Psychosis--Zambia",
+          "Schizoaffective Disorder--Zambia",
+          "Schizophreniform Disorders--Zambia",
+          "Psychoses, Brief Reactive--Zambia"
+        ],
+        "uri": "http://dspace.unza.zm/handle/123456789/5849"
+      },
+      "references": [
+        {
+          "author": "BMJ Best Practice",
+          "title": "Assessment of psychosis",
+          "publisher": "BMJ",
+          "url": "http://bestpractice.bmj.com/bestpractice/monograph/1066.html"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Mphande, F.; Kalimaposo, K.; Phiri, C.; Tembo, P.; Mwale, M.",
+        "title": "Experiences of Teachers and Pupils on E-learning Preparedness in Selected Urban Schools of Lusaka District, Zambia: An Interpretive Phenomenological Study",
+        "university": "The University of Zambia",
+        "department": "Department of Educational Psychology, Sociology and Special Education",
+        "location": "Lusaka, Zambia",
+        "year": 2024,
+        "type": "Article",
+        "publisher": "International Journal of Advanced Multidisciplinary Research and Studies",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "E-learning",
+          "Preparedness",
+          "Teachers",
+          "Pupils",
+          "Zambia"
+        ],
+        "uri": "https://dspace.unza.zm/handle/123456789/8805"
+      },
+      "references": [
+        {
+          "author": "Abdullah, S. M.; Toycan, M.",
+          "title": "Analysis of the Factors for the Successful E-Learning Services Adoption from Education Providers' and Students' Perspectives: A case study of Private Universities in Northern Iraq",
+          "publisher": "EURASIA Journal of Mathematics, Science and Technology Education",
+          "year": 2017,
+          "pages": "14(3):1097-1109"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Mweemba, D.; Mandyata, J.; Muzata, K. K.",
+        "title": "Perceived Factors Affecting the Management of Epileptic Attacks Among Learners in a Selected School in Livingstone – Zambia",
+        "university": "University of Zambia",
+        "department": "Department of Educational Psychology, Sociology and Special Education",
+        "location": "Lusaka, Zambia",
+        "year": 2021,
+        "type": "Article",
+        "publisher": "Isagoge Journal of Humanities and Social Sciences",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Epilepsy",
+          "Seizures",
+          "Management practices",
+          "Learners with epilepsy",
+          "Zambia"
+        ],
+        "uri": "https://dspace.unza.zm/handle/123456789/8303"
+      },
+      "references": [
+        {
+          "author": "Ashman, J.; Elkina, J.",
+          "title": "Educating Children with Special Needs",
+          "publisher": "Prentice Hall",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Muzata, K. K.; Simui, F.; Mahlo, D.; Ng'uni, P.",
+        "title": "Status of Zambia's Inclusive Education through the Lenses of Teachers",
+        "university": "University of Zambia",
+        "department": "Department of Educational Psychology, Sociology and Special Education",
+        "location": "Lusaka, Zambia",
+        "year": 2021,
+        "type": "Article",
+        "publisher": "African Journal of Teacher Education (AJOTE)",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Inclusive education",
+          "Zambia",
+          "Teachers",
+          "Status"
+        ],
+        "uri": "https://dspace.unza.zm/handle/123456789/8284"
+      },
+      "references": [
+        {
+          "author": "Al-Shammari, Z.; Faulkner, P. E.; Forlin, C.",
+          "title": "Theories based Inclusive Education Practices",
+          "publisher": "Education Quarterly Reviews",
+          "year": 2019,
+          "pages": "2(2):408-414"
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Ndhlovu, Mutinta Cholwe; Chikopela, Rose; Mandyata, Joseph M.; Ndhlovu, Daniel",
+        "title": "Lived Experiences of Road Traffic Accident Victims on Rehabilitation Counselling at a Selected Orthopedic Hospital in Lusaka District, Zambia",
+        "university": "University of Zambia",
+        "department": "Institute of Distance Education; Department of Educational Psychology, Sociology and Special Education",
+        "location": "Lusaka, Zambia",
+        "year": 2021,
+        "type": "Article",
+        "publisher": "Global Scientific Journal",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Rehabilitation counselling",
+          "Disability studies",
+          "Road traffic accidents",
+          "Orthopedic hospital care",
+          "Guidance and counselling in Zambia"
+        ],
+        "uri": "https://dspace.unza.zm/handle/123456789/8235"
+      },
+      "references": [
+        {
+          "author": "Armstrong, A.J.",
+          "title": "Rehabilitation Counseling",
+          "publisher": "Encyclopedia of Clinical Neuropsychology, Springer",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "paper": {
+        "author": "Kumatongo, B.; Muzata, K. K.",
+        "title": "Barriers and Facilitators to academic performance of learners with Hearing Impairments in Zambia: A Review of Literature",
+        "university": "University of Zambia",
+        "department": "School of Education, Department of Educational Psychology, Sociology and Special Education",
+        "location": "Lusaka, Zambia",
+        "year": 2021,
+        "type": "Article",
+        "publisher": "Journal of Educational Research on Children, Parents & Teachers",
+        "repository": "UNZA DSpace",
+        "subjects": [
+          "Hearing impairment",
+          "Facilitators",
+          "Inclusive education",
+          "Academic performance"
+        ],
+        "uri": "http://localhost:4000/handle/123456789/8171"
+      },
+      "references": [
+        {
+          "author": "Abodey, E.; Ansah, J.A.",
+          "title": "Differentiated Curriculum: The Perspectives of the Special Educationist",
+          "publisher": "Research on Humanities and Social Sciences",
+          "year": 2017,
+          "pages": "7(21): 38-45"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_papers": 13,
+    "primary_institutions": [
+      "University of Zambia",
+      "Copperbelt University"
+    ],
+    "primary_locations": [
+      "Lusaka, Zambia",
+      "Ndola, Zambia"
+    ],
+    "year_range": "2017-2024",
+    "main_research_areas": [
+      "Health Sciences",
+      "Education",
+      "Psychology/Psychiatry",
+      "Public Health",
+      "Special Education"
+    ]
+  }
+}
